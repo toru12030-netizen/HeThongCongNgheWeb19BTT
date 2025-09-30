@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            background-color: lightblue;
+            padding: 20px;
+            border: 2px solid black;
+        }
+        h1, h4 {
+            text-align: center;
+        }
+        .row {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+        .row label {
+            margin-right: 5px;
+            white-space: nowrap;
+        }
+        .row input {
+            margin-right: 15px;
+        }
+        form {
+            margin-left: 150px;
+            margin-right: 150px;
+        }
+        select {
+            margin-bottom: 10px;
+        }
+        .textarea {
+            width: 650px;
+        }
+        .buttons {
+        grid-column: span 4;
+        text-align: center;
+        margin-top: 10px;
+    }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>
+            <img src="../Bai6a/logo.jpg" alt="Logo" 
+                 style="vertical-align: middle; width: 400px; height: 150px;">
+        </h1>
+        <h1>Registration Form</h1>
+        <h4>Register your Jackson Electronics product here</h4>
+
+        <form>
+            <div class="row">
+                <label for="fname">First Name:</label>
+                <input style="margin-left: 150px;" type="text" id="fname" name="fname">
+                <label for="lname">Last Name:</label>
+                <input type="text" id="lname" name="lname">
+            </div>
+            <div class="row">
+                <label for="addr1">Address #1:</label>
+                <input style="margin-left: 148px;" type="text" id="addr1" name="addr1" size="30">
+            </div>
+            <div class="row">
+                <label for="addr2">Address #2:</label>
+                <input style="margin-left: 148px;" type="text" id="addr2" name="addr2" size="30">
+            </div>
+            <div class="row">
+                <label for="fcity">City:</label>
+                <input style="margin-left: 201px;" type="text" id="fcity" name="fcity">
+                <label for="fstate">State:</label>
+                <input type="text"id="fstate" name="fstate" size="2">
+                <label for="fzip">Zip:</label>
+                <input type="text"id="fzip" name="fzip" size="3">
+            </div>
+            <div class="row">
+                <label for="fcountry">Country:</label>
+                <input style="margin-left: 172px;" type="text" id="fcountry" name="fcountry">
+            </div>
+            <hr style="border: 1px solid black;">
+            <div class="section"></div>
+            <label for="product">Product:</label>
+            <select style="margin-left: 172px;" name="product" id="product">
+                <option>ScanMaster</option>
+                <option>Master</option>
+            </select>
+            <div class="row">
+                <label for="#">Date Purchased:</label>
+                <input style="margin-left: 112px;" type="text" id="addr1" name="addr1" size="30">
+            </div>
+            <div class="row">
+                <label for="#">Serial #:</label>
+                <input style="margin-left: 172px;" type="text" id="addr1" name="addr1" size="30">
+            </div>
+            <div class="row">
+                <label for="#">Use for:</label>
+                <input style="margin-left: 172px;" type="radio" name="use"> Home
+                <input style="margin-left: 80px;" type="radio" name="use"> Educational Institution
+            </div>
+
+            <div>
+                <input style="margin-left: 233px;" type="radio" name="use"> Business
+                <input style="margin-left: 62px;" type="radio" name="use"> Other
+            </div>
+            <div>
+                <input style="margin-left: 233px; margin-top: 10px;" type="radio" name="use"> Government
+            </div>
+            <div class="row">
+                <label for="#">System (check all that apply)</label>
+                <input style="margin-left: 23px; margin-top: 10px;" type="checkbox" name="use"> Windows
+                <input style="margin-left: 62px; margin-top: 10px;" type="checkbox" name="use"> UNIX
+            </div>
+            <div>
+                <input style="margin-left: 233px;" type="checkbox" name="use"> Macintosh
+                <input style="margin-left: 57px;" type="checkbox" name="use"> Other
+            </div>
+            <hr style="border: 1px solid black;">
+            <div class="row">
+                <label for="comments">Comments?</label>
+                <textarea style="margin-left: 140px;" name="#" id="comments" rows="6" class="textarea"></textarea>
+            </div>
+            <div class="buttons">
+            <button type="submit">Click to register</button>
+            <button type="reset">Click to cancel</button>
+        </div>
+        </form>
+    </div>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact us</title>
+    <style>
+        .container {
+        width: 50%;
+        margin: auto;
+        border: 2px solid blue;
+        }
+        .row {
+            display: flex;
+            margin-left: 3px;
+            margin-bottom: 5px;
+        }
+        .textarea {
+            width: 500px;
+        }
+        .checkbox {
+            margin-left: 97px;
+        }
+    </style>
+    
+</head>
+<body>
+    <div class="container">
+        <h1><b>Contact us</b></h1>
+        <form action="#">
+            <fieldset>
+                <legend>Your message:</legend>
+                <div class="row">
+                    <label for="to">To</label>
+                    <input style="margin-left: 90px;" type="text" id = "to" name="to" value="Example Cafe">
+                </div>
+                <div class="row">
+                    <label for="your email">Your email</label>
+                    <input style="margin-left: 35px;" type="text">
+                </div>
+                <p style="display: flex; align-items: center; margin: 5px;">
+                    <label for="message">Message</label>
+                    <textarea style="margin-left: 48px;" name="#" id="message" rows="8" class="textarea"></textarea>
+                </p>
+                <div class="row">
+                    <label for="attach file">Attach File</label>
+                    <input style="margin-left: 34px;" type="file" id = "file" name = "Choose File">
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>How you found us:</legend>
+                <div class="row">
+                    <label for="how">How did you hear of us</label>
+                    <select style="margin-left: 10px; width: 150px" name="how" id="how">
+                        <option value="">Google</option>
+                        <option value="">Map</option>
+                    </select> 
+                </div>
+                <div class="row">
+                    <label for="newletter">Newletter</label>
+                    <input type="checkbox" id="newletter" name="newletter" class="checkbox">
+                    <label for="#">Ensure this box is checked if you would like to receive email updates</label>
+                </div>
+            </fieldset>
+            <p>
+                <input type="submit" value="Send message">
+            </p>
+        </form>
+        
+    </div>
+</body>
+</html>
